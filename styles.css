@@ -141,5 +141,5 @@ h1 span{color:var(--accent)}
 .gallery-dot:focus-visible{outline:2px solid white;outline-offset:1px}
 .gallery-count{border-left:1px solid #c0cac15a;color:#f1f4f2;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;padding-left:9px;margin-left:2px;white-space:nowrap}
 .game-gallery .game-art:focus-visible{outline-offset:-5px;outline:3px solid var(--game-accent)}
-@media(max-width:540px){.gallery-arrow{width:42px;height:42px;font-size:31px}.gallery-prev{left:8px}.gallery-next{right:8px}.gallery-nav{bottom:8px;padding:1px 7px;gap:1px}.gallery-dot{height:30px;width:24px}.gallery-count{font-size:11px;padding-left:6px}}
+@media(max-width:540px){.gallery-arrow{width:42px;height:42px;font-size:31px}.gallery-prev{left:8px}.gallery-next{right:8px}.gallery-nav{bottom:8px;padding:1px 6px;gap:0;max-width:calc(100% - 12px)}.gallery-dot{height:30px;width:clamp(16px,5.1vw,24px)}.gallery-count{font-size:11px;padding-left:6px}}
 .afterlight .game-gallery[data-slide="4"] img{object-position:center 88%}
