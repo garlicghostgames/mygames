@@ -57,7 +57,7 @@ for(const card of document.querySelectorAll('.game-card')){
  const artwork=card.querySelector('.game-art'),image=artwork.querySelector('img'),title=card.querySelector('h3').textContent;
  const gallery=document.createElement('div');gallery.className='game-gallery';gallery.setAttribute('role','region');gallery.setAttribute('aria-roledescription','carousel');gallery.setAttribute('aria-label',title+' gameplay screenshots');
  artwork.before(gallery);gallery.append(artwork);
- const previous=button('gallery-arrow gallery-prev','Previous '+title+' screenshot','â€¹'),next=button('gallery-arrow gallery-next','Next '+title+' screenshot','â€º');
+ const previous=button('gallery-arrow gallery-prev','Previous '+title+' screenshot'),next=button('gallery-arrow gallery-next','Next '+title+' screenshot');
  const nav=document.createElement('div');nav.className='gallery-nav';
  const dots=slides.map((_,i)=>{const dot=button('gallery-dot','Screenshot '+(i+1)+' of '+slides.length);nav.append(dot);dot.addEventListener('click',()=>select(i));return dot;});
  const count=document.createElement('span');count.className='gallery-count';count.setAttribute('aria-live','polite');count.setAttribute('aria-atomic','true');nav.append(count);
